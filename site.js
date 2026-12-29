@@ -1,7 +1,7 @@
-const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798568830').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
+const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798570993').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
 const P=[credito,voos,analista];let atual=P[0];
 const HAB=()=>[
- [t('BI e análise','BI and analytics'),'Power BI, DAX, Power Query, '+t('modelagem semântica','semantic modeling')+', Power BI Embedded, Tabular Editor',t('No trabalho, todos os dias','At work, every day')],
+ [t('BI e análise','BI and analytics'),'Power BI, DAX, Power Query, '+t('modelagem semântica','semantic modeling')+', Power BI Embedded, Tabular Editor',t('No trabalho, todos os dias, e no Radar de crédito','At work, every day, and in Credit radar')],
  [t('Engenharia de dados','Data engineering'),'Microsoft Fabric, Lakehouse, Delta Lake, Azure, PySpark',t('No trabalho; PySpark em projeto próprio','At work; PySpark in a personal project')],
  [t('Modelagem e testes de dados','Data modeling and testing'),'SQL, dbt, DuckDB, GitHub Actions',t('SQL no trabalho; todas nos projetos','SQL at work; all of them in the projects')],
  [t('Ciência de dados','Data science'),'Python, pandas, Polars, scikit-learn, LightGBM, XGBoost, FastAPI',t('Python no trabalho; previsões nos projetos','Python at work; forecasts in the projects')],
