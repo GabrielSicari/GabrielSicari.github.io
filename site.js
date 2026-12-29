@@ -1,4 +1,4 @@
-const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798568523').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
+const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798568830').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
 const P=[credito,voos,analista];let atual=P[0];
 const HAB=()=>[
  [t('BI e análise','BI and analytics'),'Power BI, DAX, Power Query, '+t('modelagem semântica','semantic modeling')+', Power BI Embedded, Tabular Editor',t('No trabalho, todos os dias','At work, every day')],
