@@ -1,10 +1,11 @@
-const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798558529').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
-const P=[credito,voos];let atual=P[0];
+const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798568523').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
+const P=[credito,voos,analista];let atual=P[0];
 const HAB=()=>[
  [t('BI e análise','BI and analytics'),'Power BI, DAX, Power Query, '+t('modelagem semântica','semantic modeling')+', Power BI Embedded, Tabular Editor',t('No trabalho, todos os dias','At work, every day')],
  [t('Engenharia de dados','Data engineering'),'Microsoft Fabric, Lakehouse, Delta Lake, Azure, PySpark',t('No trabalho; PySpark em projeto próprio','At work; PySpark in a personal project')],
  [t('Modelagem e testes de dados','Data modeling and testing'),'SQL, dbt, DuckDB, GitHub Actions',t('SQL no trabalho; todas nos projetos','SQL at work; all of them in the projects')],
- [t('Ciência de dados','Data science'),'Python, pandas, Polars, scikit-learn, LightGBM, XGBoost, FastAPI',t('Python no trabalho; previsões nos projetos','Python at work; forecasts in the projects')]];
+ [t('Ciência de dados','Data science'),'Python, pandas, Polars, scikit-learn, LightGBM, XGBoost, FastAPI',t('Python no trabalho; previsões nos projetos','Python at work; forecasts in the projects')],
+ [t('IA generativa','Generative AI'),t('Agentes com ferramentas, busca em documentos, avaliação com gabarito, MCP','Tool-using agents, document search, evaluation with an answer key, MCP'),t('IA no trabalho para editar e testar relatórios; agente em projeto próprio','AI at work to edit and test reports; agent in a personal project')]];
 function tudo(){document.documentElement.lang=en?'en':'pt-BR';document.title=t('Gabriel Sicari Moretti, profissional de dados','Gabriel Sicari Moretti, data professional');
  $('#raiz').innerHTML=`
  <header><div class="in"><a class="nm" href="#${t('pt','en')}">Gabriel Sicari Moretti</a><nav><a href="#projetos" data-r>${t('Projetos','Projects')}</a><a href="#trabalho" data-r>${t('Experiência','Experience')}</a><a href="#contato" data-r>${t('Contato','Contact')}</a></nav><div class="lg" role="group" aria-label="${t('Idioma','Language')}"><button data-l="pt" aria-pressed="${!en}">PT</button><button data-l="en" aria-pressed="${en}">EN</button></div></div></header>
