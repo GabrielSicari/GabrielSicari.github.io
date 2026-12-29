@@ -1,8 +1,8 @@
-const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798558419').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
+const dado=(n,txt)=>window.EMBUTIDO?Promise.resolve(txt?EMBUTIDO[n]:JSON.parse(EMBUTIDO[n])):fetch('dados/'+n+'?v=1798558529').then(r=>{if(!r.ok)throw Error(n);return txt?r.text():r.json()});
 const P=[credito,voos];let atual=P[0];
 const HAB=()=>[
  [t('BI e análise','BI and analytics'),'Power BI, DAX, Power Query, '+t('modelagem semântica','semantic modeling')+', Power BI Embedded, Tabular Editor',t('No trabalho, todos os dias','At work, every day')],
- [t('Engenharia de dados','Data engineering'),'PySpark, Microsoft Fabric, Lakehouse, Delta Lake, Azure',t('No trabalho','At work')],
+ [t('Engenharia de dados','Data engineering'),'Microsoft Fabric, Lakehouse, Delta Lake, Azure, PySpark',t('No trabalho; PySpark em projeto próprio','At work; PySpark in a personal project')],
  [t('Modelagem e testes de dados','Data modeling and testing'),'SQL, dbt, DuckDB, GitHub Actions',t('SQL no trabalho; todas nos projetos','SQL at work; all of them in the projects')],
  [t('Ciência de dados','Data science'),'Python, pandas, Polars, scikit-learn, LightGBM, XGBoost, FastAPI',t('Python no trabalho; previsões nos projetos','Python at work; forecasts in the projects')]];
 function tudo(){document.documentElement.lang=en?'en':'pt-BR';document.title=t('Gabriel Sicari Moretti, profissional de dados','Gabriel Sicari Moretti, data professional');
