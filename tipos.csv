@@ -1,0 +1,537 @@
+uf,tipo_acidente,ac,m
+AC,Atropelamento de Animal,32,0
+AC,Atropelamento de Pedestre,44,9
+AC,Capotamento,31,3
+AC,Colisao com objeto,25,1
+AC,Colisao com objeto estatico,10,0
+AC,Colisao frontal,51,21
+AC,Colisao lateral,50,0
+AC,Colisao lateral mesmo sentido,82,1
+AC,Colisao lateral sentido oposto,14,6
+AC,Colisao transversal,146,15
+AC,Colisao traseira,194,8
+AC,Danos eventuais,4,0
+AC,Derramamento de carga,1,1
+AC,Engavetamento,2,0
+AC,Eventos atipicos,2,0
+AC,Incendio,4,0
+AC,Queda de ocupante de veiculo,62,2
+AC,Saida de leito carrocavel,181,8
+AC,Tombamento,62,2
+AL,Atropelamento de Animal,110,12
+AL,Atropelamento de Pedestre,122,49
+AL,Capotamento,93,8
+AL,Colisao com objeto,125,9
+AL,Colisao com objeto em movimento,3,1
+AL,Colisao com objeto estatico,59,4
+AL,Colisao frontal,241,92
+AL,Colisao lateral,66,5
+AL,Colisao lateral mesmo sentido,70,1
+AL,Colisao lateral sentido oposto,53,9
+AL,Colisao transversal,290,23
+AL,Colisao traseira,319,21
+AL,Danos eventuais,2,0
+AL,Derramamento de carga,8,0
+AL,Engavetamento,8,0
+AL,Eventos atipicos,13,1
+AL,Incendio,53,0
+AL,Queda de ocupante de veiculo,146,10
+AL,Saida de leito carrocavel,422,29
+AL,Tombamento,212,16
+AM,Atropelamento de Animal,17,1
+AM,Atropelamento de Pedestre,21,12
+AM,Capotamento,21,2
+AM,Colisao com objeto,17,0
+AM,Colisao com objeto estatico,6,0
+AM,Colisao frontal,29,8
+AM,Colisao lateral,7,0
+AM,Colisao lateral mesmo sentido,16,1
+AM,Colisao lateral sentido oposto,16,1
+AM,Colisao transversal,30,3
+AM,Colisao traseira,59,4
+AM,Danos eventuais,2,0
+AM,Derramamento de carga,1,0
+AM,Engavetamento,6,0
+AM,Eventos atipicos,6,5
+AM,Incendio,10,0
+AM,Queda de ocupante de veiculo,15,1
+AM,Saida de leito carrocavel,126,16
+AM,Tombamento,38,1
+AP,Atropelamento de Animal,10,0
+AP,Atropelamento de Pedestre,33,7
+AP,Capotamento,28,1
+AP,Colisao com objeto,25,1
+AP,Colisao com objeto em movimento,1,0
+AP,Colisao com objeto estatico,5,0
+AP,Colisao frontal,53,15
+AP,Colisao lateral,23,0
+AP,Colisao lateral mesmo sentido,42,0
+AP,Colisao lateral sentido oposto,18,0
+AP,Colisao transversal,92,3
+AP,Colisao traseira,123,7
+AP,Danos eventuais,2,0
+AP,Engavetamento,5,0
+AP,Eventos atipicos,4,0
+AP,Incendio,6,0
+AP,Queda de ocupante de veiculo,14,0
+AP,Saida de leito carrocavel,123,15
+AP,Tombamento,34,0
+BA,Atropelamento de Animal,298,36
+BA,Atropelamento de Pedestre,656,240
+BA,Capotamento,481,40
+BA,Colisao com objeto,359,53
+BA,Colisao com objeto em movimento,17,0
+BA,Colisao com objeto estatico,128,13
+BA,Colisao frontal,1773,831
+BA,Colisao lateral,420,38
+BA,Colisao lateral mesmo sentido,650,39
+BA,Colisao lateral sentido oposto,500,68
+BA,Colisao transversal,1741,173
+BA,Colisao traseira,2225,185
+BA,Danos eventuais,6,0
+BA,Derramamento de carga,39,1
+BA,Engavetamento,208,5
+BA,Eventos atipicos,43,7
+BA,Incendio,391,0
+BA,Queda de ocupante de veiculo,649,45
+BA,Saida de leito carrocavel,2195,236
+BA,Tombamento,1179,89
+CE,Atropelamento de Animal,158,11
+CE,Atropelamento de Pedestre,387,108
+CE,Capotamento,91,7
+CE,Colisao com objeto,221,24
+CE,Colisao com objeto em movimento,4,0
+CE,Colisao com objeto estatico,95,22
+CE,Colisao frontal,413,195
+CE,Colisao lateral,225,14
+CE,Colisao lateral mesmo sentido,444,11
+CE,Colisao lateral sentido oposto,118,10
+CE,Colisao transversal,874,86
+CE,Colisao traseira,1220,65
+CE,Danos eventuais,11,0
+CE,Derramamento de carga,17,0
+CE,Engavetamento,86,0
+CE,Eventos atipicos,16,0
+CE,Incendio,85,0
+CE,Queda de ocupante de veiculo,295,15
+CE,Saida de leito carrocavel,574,50
+CE,Tombamento,497,27
+DF,Atropelamento de Animal,29,2
+DF,Atropelamento de Pedestre,223,46
+DF,Capotamento,145,3
+DF,Colisao com objeto,141,4
+DF,Colisao com objeto em movimento,1,0
+DF,Colisao com objeto estatico,35,0
+DF,Colisao frontal,70,18
+DF,Colisao lateral,185,1
+DF,Colisao lateral mesmo sentido,465,10
+DF,Colisao lateral sentido oposto,15,0
+DF,Colisao transversal,318,17
+DF,Colisao traseira,1138,31
+DF,Danos eventuais,2,0
+DF,Derramamento de carga,6,0
+DF,Engavetamento,83,0
+DF,Eventos atipicos,9,0
+DF,Incendio,23,0
+DF,Queda de ocupante de veiculo,190,3
+DF,Saida de leito carrocavel,656,36
+DF,Tombamento,162,2
+ES,Atropelamento de Animal,100,3
+ES,Atropelamento de Pedestre,546,95
+ES,Capotamento,204,7
+ES,Colisao com objeto,379,22
+ES,Colisao com objeto em movimento,13,1
+ES,Colisao com objeto estatico,173,14
+ES,Colisao frontal,739,224
+ES,Colisao lateral,376,9
+ES,Colisao lateral mesmo sentido,753,25
+ES,Colisao lateral sentido oposto,222,12
+ES,Colisao transversal,1621,58
+ES,Colisao traseira,1702,36
+ES,Danos eventuais,5,0
+ES,Derramamento de carga,25,3
+ES,Engavetamento,114,1
+ES,Eventos atipicos,25,0
+ES,Incendio,105,0
+ES,Queda de ocupante de veiculo,693,18
+ES,Saida de leito carrocavel,813,50
+ES,Tombamento,964,29
+GO,Atropelamento de Animal,210,8
+GO,Atropelamento de Pedestre,598,171
+GO,Capotamento,405,11
+GO,Colisao com objeto,588,57
+GO,Colisao com objeto em movimento,16,0
+GO,Colisao com objeto estatico,204,16
+GO,Colisao frontal,638,324
+GO,Colisao lateral,367,16
+GO,Colisao lateral mesmo sentido,745,35
+GO,Colisao lateral sentido oposto,213,36
+GO,Colisao transversal,1176,83
+GO,Colisao traseira,2458,136
+GO,Danos eventuais,17,0
+GO,Derramamento de carga,22,2
+GO,Engavetamento,140,6
+GO,Eventos atipicos,46,4
+GO,Incendio,277,0
+GO,Queda de ocupante de veiculo,576,13
+GO,Saida de leito carrocavel,3113,200
+GO,Tombamento,829,36
+MA,Atropelamento de Animal,100,15
+MA,Atropelamento de Pedestre,192,77
+MA,Capotamento,106,16
+MA,Colisao com objeto,122,32
+MA,Colisao com objeto em movimento,4,0
+MA,Colisao com objeto estatico,43,8
+MA,Colisao frontal,711,362
+MA,Colisao lateral,138,18
+MA,Colisao lateral mesmo sentido,238,24
+MA,Colisao lateral sentido oposto,197,49
+MA,Colisao transversal,782,70
+MA,Colisao traseira,794,107
+MA,Danos eventuais,4,0
+MA,Derramamento de carga,10,0
+MA,Engavetamento,61,0
+MA,Eventos atipicos,15,4
+MA,Incendio,79,0
+MA,Queda de ocupante de veiculo,139,25
+MA,Saida de leito carrocavel,468,76
+MA,Tombamento,321,40
+MG,Atropelamento de Animal,496,24
+MG,Atropelamento de Pedestre,1409,378
+MG,Capotamento,989,46
+MG,Colisao com objeto,2215,100
+MG,Colisao com objeto em movimento,34,1
+MG,Colisao com objeto estatico,738,46
+MG,Colisao frontal,2293,895
+MG,Colisao lateral,851,33
+MG,Colisao lateral mesmo sentido,1887,72
+MG,Colisao lateral sentido oposto,669,75
+MG,Colisao transversal,2976,195
+MG,Colisao traseira,5365,250
+MG,Danos eventuais,32,1
+MG,Derramamento de carga,111,1
+MG,Engavetamento,499,30
+MG,Eventos atipicos,130,7
+MG,Incendio,817,0
+MG,Queda de ocupante de veiculo,1248,33
+MG,Saida de leito carrocavel,7257,422
+MG,Tombamento,3959,229
+MS,Atropelamento de Animal,275,10
+MS,Atropelamento de Pedestre,203,64
+MS,Capotamento,103,6
+MS,Colisao com objeto,387,37
+MS,Colisao com objeto em movimento,8,0
+MS,Colisao com objeto estatico,96,6
+MS,Colisao frontal,456,250
+MS,Colisao lateral,137,8
+MS,Colisao lateral mesmo sentido,246,11
+MS,Colisao lateral sentido oposto,245,34
+MS,Colisao transversal,790,36
+MS,Colisao traseira,842,58
+MS,Danos eventuais,8,1
+MS,Derramamento de carga,13,1
+MS,Engavetamento,89,7
+MS,Eventos atipicos,33,1
+MS,Incendio,196,0
+MS,Queda de ocupante de veiculo,84,2
+MS,Saida de leito carrocavel,1506,81
+MS,Tombamento,805,20
+MT,Atropelamento de Animal,148,8
+MT,Atropelamento de Pedestre,215,68
+MT,Capotamento,244,15
+MT,Colisao com objeto,223,14
+MT,Colisao com objeto em movimento,8,0
+MT,Colisao com objeto estatico,68,4
+MT,Colisao frontal,721,401
+MT,Colisao lateral,267,18
+MT,Colisao lateral mesmo sentido,456,33
+MT,Colisao lateral sentido oposto,313,48
+MT,Colisao transversal,1030,59
+MT,Colisao traseira,1323,110
+MT,Danos eventuais,6,0
+MT,Derramamento de carga,24,0
+MT,Engavetamento,112,2
+MT,Eventos atipicos,38,5
+MT,Incendio,269,0
+MT,Queda de ocupante de veiculo,480,23
+MT,Saida de leito carrocavel,2073,142
+MT,Tombamento,790,38
+PA,Atropelamento de Animal,61,14
+PA,Atropelamento de Pedestre,171,81
+PA,Capotamento,52,7
+PA,Colisao com objeto,92,23
+PA,Colisao com objeto em movimento,4,0
+PA,Colisao com objeto estatico,37,4
+PA,Colisao frontal,435,229
+PA,Colisao lateral,119,12
+PA,Colisao lateral mesmo sentido,197,24
+PA,Colisao lateral sentido oposto,138,29
+PA,Colisao transversal,621,54
+PA,Colisao traseira,601,92
+PA,Danos eventuais,12,0
+PA,Derramamento de carga,9,0
+PA,Engavetamento,61,4
+PA,Eventos atipicos,25,1
+PA,Incendio,34,0
+PA,Queda de ocupante de veiculo,64,3
+PA,Saida de leito carrocavel,440,59
+PA,Tombamento,349,42
+PB,Atropelamento de Animal,174,19
+PB,Atropelamento de Pedestre,290,94
+PB,Capotamento,82,4
+PB,Colisao com objeto,390,28
+PB,Colisao com objeto em movimento,2,0
+PB,Colisao com objeto estatico,149,9
+PB,Colisao frontal,327,97
+PB,Colisao lateral,135,4
+PB,Colisao lateral mesmo sentido,392,14
+PB,Colisao lateral sentido oposto,61,2
+PB,Colisao transversal,613,40
+PB,Colisao traseira,1269,68
+PB,Danos eventuais,3,0
+PB,Derramamento de carga,8,0
+PB,Engavetamento,152,0
+PB,Eventos atipicos,11,0
+PB,Incendio,72,0
+PB,Queda de ocupante de veiculo,238,4
+PB,Saida de leito carrocavel,885,60
+PB,Tombamento,611,29
+PE,Atropelamento de Animal,345,38
+PE,Atropelamento de Pedestre,811,242
+PE,Capotamento,295,13
+PE,Colisao com objeto,455,40
+PE,Colisao com objeto em movimento,15,0
+PE,Colisao com objeto estatico,173,14
+PE,Colisao frontal,874,347
+PE,Colisao lateral,375,17
+PE,Colisao lateral mesmo sentido,995,31
+PE,Colisao lateral sentido oposto,226,20
+PE,Colisao transversal,1302,93
+PE,Colisao traseira,2313,129
+PE,Danos eventuais,14,0
+PE,Derramamento de carga,17,1
+PE,Engavetamento,145,2
+PE,Eventos atipicos,44,2
+PE,Incendio,199,1
+PE,Queda de ocupante de veiculo,409,25
+PE,Saida de leito carrocavel,1227,149
+PE,Tombamento,600,45
+PI,Atropelamento de Animal,208,24
+PI,Atropelamento de Pedestre,236,80
+PI,Capotamento,75,2
+PI,Colisao com objeto,284,32
+PI,Colisao com objeto em movimento,7,0
+PI,Colisao com objeto estatico,74,7
+PI,Colisao frontal,369,148
+PI,Colisao lateral,142,8
+PI,Colisao lateral mesmo sentido,306,21
+PI,Colisao lateral sentido oposto,122,15
+PI,Colisao transversal,882,63
+PI,Colisao traseira,773,66
+PI,Danos eventuais,10,0
+PI,Derramamento de carga,6,0
+PI,Engavetamento,50,0
+PI,Eventos atipicos,16,0
+PI,Incendio,76,0
+PI,Queda de ocupante de veiculo,111,7
+PI,Saida de leito carrocavel,602,70
+PI,Tombamento,368,31
+PR,Atropelamento de Animal,222,7
+PR,Atropelamento de Pedestre,1317,406
+PR,Capotamento,771,16
+PR,Colisao com objeto,1700,90
+PR,Colisao com objeto em movimento,30,1
+PR,Colisao com objeto estatico,588,30
+PR,Colisao frontal,1717,611
+PR,Colisao lateral,848,25
+PR,Colisao lateral mesmo sentido,2127,64
+PR,Colisao lateral sentido oposto,442,38
+PR,Colisao transversal,3478,205
+PR,Colisao traseira,5623,242
+PR,Danos eventuais,18,1
+PR,Derramamento de carga,74,1
+PR,Engavetamento,429,21
+PR,Eventos atipicos,71,9
+PR,Incendio,464,1
+PR,Queda de ocupante de veiculo,1389,34
+PR,Saida de leito carrocavel,5583,321
+PR,Tombamento,2087,105
+RJ,Atropelamento de Animal,266,11
+RJ,Atropelamento de Pedestre,1191,295
+RJ,Capotamento,684,16
+RJ,Colisao com objeto,1504,74
+RJ,Colisao com objeto em movimento,20,0
+RJ,Colisao com objeto estatico,515,30
+RJ,Colisao frontal,1061,230
+RJ,Colisao lateral,553,16
+RJ,Colisao lateral mesmo sentido,1565,39
+RJ,Colisao lateral sentido oposto,311,23
+RJ,Colisao transversal,1834,73
+RJ,Colisao traseira,3693,133
+RJ,Danos eventuais,11,0
+RJ,Derramamento de carga,50,3
+RJ,Engavetamento,443,6
+RJ,Eventos atipicos,61,2
+RJ,Incendio,548,1
+RJ,Queda de ocupante de veiculo,1336,34
+RJ,Saida de leito carrocavel,1815,110
+RJ,Tombamento,1569,56
+RN,Atropelamento de Animal,212,6
+RN,Atropelamento de Pedestre,296,65
+RN,Capotamento,126,7
+RN,Colisao com objeto,222,17
+RN,Colisao com objeto em movimento,4,0
+RN,Colisao com objeto estatico,104,13
+RN,Colisao frontal,351,97
+RN,Colisao lateral,187,5
+RN,Colisao lateral mesmo sentido,454,9
+RN,Colisao lateral sentido oposto,93,5
+RN,Colisao transversal,792,37
+RN,Colisao traseira,1287,65
+RN,Danos eventuais,2,0
+RN,Derramamento de carga,9,0
+RN,Engavetamento,88,1
+RN,Eventos atipicos,15,1
+RN,Incendio,74,0
+RN,Queda de ocupante de veiculo,277,11
+RN,Saida de leito carrocavel,408,40
+RN,Tombamento,320,15
+RO,Atropelamento de Animal,93,7
+RO,Atropelamento de Pedestre,204,43
+RO,Capotamento,66,3
+RO,Colisao com objeto,206,20
+RO,Colisao com objeto em movimento,1,0
+RO,Colisao com objeto estatico,78,9
+RO,Colisao frontal,314,121
+RO,Colisao lateral,205,5
+RO,Colisao lateral mesmo sentido,504,13
+RO,Colisao lateral sentido oposto,147,13
+RO,Colisao transversal,1237,20
+RO,Colisao traseira,1023,33
+RO,Danos eventuais,4,0
+RO,Derramamento de carga,11,0
+RO,Engavetamento,62,1
+RO,Eventos atipicos,17,0
+RO,Incendio,60,0
+RO,Queda de ocupante de veiculo,271,4
+RO,Saida de leito carrocavel,677,42
+RO,Tombamento,454,18
+RR,Atropelamento de Animal,32,3
+RR,Atropelamento de Pedestre,62,22
+RR,Capotamento,30,2
+RR,Colisao com objeto,32,7
+RR,Colisao com objeto em movimento,1,0
+RR,Colisao com objeto estatico,9,0
+RR,Colisao frontal,60,24
+RR,Colisao lateral,31,2
+RR,Colisao lateral mesmo sentido,63,2
+RR,Colisao lateral sentido oposto,21,4
+RR,Colisao transversal,89,10
+RR,Colisao traseira,180,11
+RR,Danos eventuais,2,0
+RR,Engavetamento,11,0
+RR,Eventos atipicos,4,0
+RR,Incendio,17,0
+RR,Queda de ocupante de veiculo,47,3
+RR,Saida de leito carrocavel,156,13
+RR,Tombamento,39,3
+RS,Atropelamento de Animal,324,17
+RS,Atropelamento de Pedestre,610,155
+RS,Capotamento,262,2
+RS,Colisao com objeto,990,24
+RS,Colisao com objeto em movimento,8,3
+RS,Colisao com objeto estatico,278,8
+RS,Colisao frontal,1324,459
+RS,Colisao lateral,513,14
+RS,Colisao lateral mesmo sentido,1203,15
+RS,Colisao lateral sentido oposto,438,28
+RS,Colisao transversal,3310,110
+RS,Colisao traseira,2846,103
+RS,Danos eventuais,11,1
+RS,Derramamento de carga,38,2
+RS,Engavetamento,263,3
+RS,Eventos atipicos,50,3
+RS,Incendio,327,1
+RS,Queda de ocupante de veiculo,342,8
+RS,Saida de leito carrocavel,4146,193
+RS,Tombamento,1237,31
+SC,Atropelamento de Animal,171,7
+SC,Atropelamento de Pedestre,926,245
+SC,Capotamento,634,8
+SC,Colisao com objeto,1943,58
+SC,Colisao com objeto em movimento,22,0
+SC,Colisao com objeto estatico,586,23
+SC,Colisao frontal,2091,509
+SC,Colisao lateral,1157,15
+SC,Colisao lateral mesmo sentido,2805,47
+SC,Colisao lateral sentido oposto,592,36
+SC,Colisao transversal,4878,111
+SC,Colisao traseira,6104,145
+SC,Danos eventuais,14,0
+SC,Derramamento de carga,54,1
+SC,Engavetamento,502,9
+SC,Eventos atipicos,68,3
+SC,Incendio,360,1
+SC,Queda de ocupante de veiculo,970,15
+SC,Saida de leito carrocavel,4089,154
+SC,Tombamento,2501,67
+SE,Atropelamento de Animal,60,6
+SE,Atropelamento de Pedestre,121,35
+SE,Capotamento,57,3
+SE,Colisao com objeto,166,8
+SE,Colisao com objeto em movimento,4,0
+SE,Colisao com objeto estatico,43,3
+SE,Colisao frontal,172,56
+SE,Colisao lateral,60,2
+SE,Colisao lateral mesmo sentido,94,0
+SE,Colisao lateral sentido oposto,33,1
+SE,Colisao transversal,261,16
+SE,Colisao traseira,391,16
+SE,Danos eventuais,2,0
+SE,Derramamento de carga,5,0
+SE,Engavetamento,23,0
+SE,Eventos atipicos,7,0
+SE,Incendio,33,0
+SE,Queda de ocupante de veiculo,111,1
+SE,Saida de leito carrocavel,297,11
+SE,Tombamento,188,8
+SP,Atropelamento de Animal,131,3
+SP,Atropelamento de Pedestre,960,357
+SP,Capotamento,538,6
+SP,Colisao com objeto,1561,52
+SP,Colisao com objeto em movimento,25,2
+SP,Colisao com objeto estatico,535,21
+SP,Colisao frontal,312,69
+SP,Colisao lateral,577,10
+SP,Colisao lateral mesmo sentido,1866,30
+SP,Colisao lateral sentido oposto,82,1
+SP,Colisao transversal,755,14
+SP,Colisao traseira,4438,183
+SP,Danos eventuais,19,1
+SP,Derramamento de carga,48,2
+SP,Engavetamento,553,12
+SP,Eventos atipicos,96,7
+SP,Incendio,458,0
+SP,Queda de ocupante de veiculo,980,18
+SP,Saida de leito carrocavel,1554,78
+SP,Tombamento,1951,49
+TO,Atropelamento de Animal,47,9
+TO,Atropelamento de Pedestre,72,27
+TO,Capotamento,57,7
+TO,Colisao com objeto,78,5
+TO,Colisao com objeto em movimento,1,0
+TO,Colisao com objeto estatico,24,3
+TO,Colisao frontal,241,126
+TO,Colisao lateral,77,10
+TO,Colisao lateral mesmo sentido,101,4
+TO,Colisao lateral sentido oposto,97,11
+TO,Colisao transversal,297,33
+TO,Colisao traseira,358,32
+TO,Danos eventuais,5,0
+TO,Derramamento de carga,6,0
+TO,Engavetamento,24,0
+TO,Eventos atipicos,17,1
+TO,Incendio,72,0
+TO,Queda de ocupante de veiculo,100,5
+TO,Saida de leito carrocavel,402,49
+TO,Tombamento,196,10

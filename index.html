@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Portfólio Gabriel Sicari</title>
+<meta name="claude:search" content="Portfólio bilíngue de um desenvolvedor de BI, em português e inglês, com um painel interativo sobre mortes em rodovias federais. A pessoa filtra por estado e vê os trechos mais letais. Visual azul e branco inspirado em placas de rodovia. Também: site pessoal, data portfolio, dashboard, BI portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1524);--ink:light-dark(#0f1b33,#eef3fc);--mut:light-dark(#51607c,#a3b1cb);--line:light-dark(#d5dcea,#26344e);--blue:light-dark(#1f55c4,#5b8def);--hot:light-dark(#d9480f,#e8612c);--sign:light-dark(#123a94,#102c6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}h2{font-size:clamp(28px,4.2vw,44px);max-width:24ch}h3{font-size:19px;line-height:1.25}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}.mut{color:var(--mut);font-size:15px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{background:var(--sign);color:#fff;padding-block:18px clamp(28px,4vw,52px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}nav a{padding:11px 0;text-decoration:none;font-weight:600;font-size:16px}nav a:hover{text-decoration:underline}
+.lang{margin-left:auto;display:flex;border:2px solid #fff;border-radius:8px;overflow:hidden}.lang a{padding:8px 14px;min-width:48px;text-align:center}.lang a[aria-current]{background:#fff;color:#123a94}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:end;margin-top:clamp(24px,5vw,56px)}
+.hero h1{font-size:clamp(36px,5.4vw,60px)}.hero p{margin-top:16px;font-size:19px;max-width:44ch}
+.pic svg{display:block;width:100%;height:clamp(190px,27vw,300px)}.pic p{font-size:15px;margin-top:10px;max-width:none}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(20px,4vw,48px);margin-top:clamp(28px,4vw,48px);padding-top:24px;border-top:2px solid #ffffff66}
+.res b{display:block;font-size:clamp(26px,3.6vw,40px);line-height:1.1;font-weight:800}.res span{font-size:16px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top"><div class="in">
+<nav><a href="#projetos" data-i="n1">Projetos</a><a href="#sobre" data-i="n2">Sobre</a><a href="#contato" data-i="n3">Contato</a><span class="lang"><a href="#pt" id="lpt">PT</a><a href="#en" id="len">EN</a></span></nav>
+<div class="hero"><div><h1>Gabriel Sicari Moretti</h1><p data-i="h1">Desenvolvedor de BI. Construo modelos semânticos rápidos e painéis que levam a uma decisão, com Power BI, Microsoft Fabric, SQL e Python.</p></div>
+<figure class="pic" style="margin:0"><svg id="heroSvg" role="img"></svg><p data-i="hc">Mortes em rodovias federais, 2020 a 2023. Cada barra reúne 1% dos trechos de 10 km. Os 10% mais letais, em laranja, somam 39%.</p></figure></div>
+<div class="res"><div><b data-i="r1">60 → 4</b><span data-i="r1t">dashboards, depois de centralizar as métricas</span></div><div><b data-i="r2">−50%</b><span data-i="r2t">no custo de capacidade da plataforma de BI</span></div><div><b data-i="r3">30 → 3 min</b><span data-i="r3t">para atualizar os modelos otimizados</span></div></div>
+</div></header>
+
+<style>
+.lead{margin-top:16px;font-size:19px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:32px 0 22px}select{font:600 16px Overpass,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--blue);border-radius:8px;min-height:44px;padding:6px 12px}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-block:2px solid var(--ink);padding:18px 0}.kpi b{display:block;font-size:clamp(24px,3.4vw,38px);line-height:1.1}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px}
+.rows{margin-top:18px;display:grid;gap:9px}.row{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:15px}.row i{display:block;height:18px;border-radius:0 4px 4px 0;background:var(--hot)}.row i.b{background:var(--blue)}.row b{text-align:right;font-variant-numeric:tabular-nums}.pair{display:grid;gap:2px}.pair i{height:11px}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;margin-top:10px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;background:var(--blue)}.key span+span::before{background:var(--hot)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;font-size:14px;max-width:260px;display:none;z-index:9}
+.code{margin-top:28px;font-weight:600}.code a{display:inline-block;padding:10px 0}
+.test{background:light-dark(#eaf0fc,#13213a)}.test .row{grid-template-columns:minmax(0,17em) minmax(0,1fr) 3em;font-size:16px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:34px}.cols p{margin-top:8px;font-size:16px}
+@media(max-width:760px){.two,.cols{grid-template-columns:minmax(0,1fr)}.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.test .row{grid-template-columns:minmax(0,1fr) 3em}.test .row>span:first-child{grid-column:1/-1}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,8.6em) minmax(0,1fr) 2.6em;gap:8px;font-size:14px}}
+</style>
+<main><section class="band" id="projetos"><div class="in">
+<h2 data-i="p1">Por onde começar a fiscalizar as rodovias</h2>
+<p class="lead" data-i="p1l">Analisei 260 mil acidentes registrados pela PRF para montar uma lista de prioridade. Escolher 10% dos trechos já alcança cerca de um terço das mortes do ano seguinte.</p>
+<div class="bar"><label for="uf" data-i="ufl">Estado</label><select id="uf"></select><span class="mut" id="st" role="status"></span></div>
+<div class="kpi"><div><b id="k1">–</b><span data-i="k1">mortes</span></div><div><b id="k2">–</b><span data-i="k2">acidentes</span></div><div><b id="k3">–</b><span data-i="k3">mortes a cada 100 acidentes</span></div><div><b id="k4">–</b><span data-i="k4">das mortes em 10% dos trechos</span></div></div>
+<div class="two"><div><h3 data-i="c1">Os 10 trechos com mais mortes</h3><p class="mut" data-i="c1s">Trechos de 10 km, 2020 a 2023</p><div class="rows" id="top"></div></div>
+<div><h3 data-i="c2">Poucos tipos de acidente matam mais</h3><div class="key"><span data-i="kA">% dos acidentes</span><span data-i="kB">% das mortes</span></div><div class="rows" id="tipos"></div></div></div>
+</div></section>
+
+<section class="band test"><div class="in"><h2 data-i="t1">A lista continua valendo no ano seguinte?</h2>
+<p class="lead" data-i="t1l">Escolhi os trechos com dados de 2020 a 2022 e medi em 2023. O número cai de 41% para 31%, porque parte da concentração é acaso. Ainda assim, é três vezes o que uma escolha aleatória alcançaria.</p>
+<div class="rows" style="margin-top:26px"><div class="row"><span data-i="t2">Nos anos usados para escolher</span><i class="b" style="width:41%"></i><b>41%</b></div><div class="row"><span data-i="t3">Em 2023, o teste real</span><i style="width:31%"></i><b>31%</b></div><div class="row"><span data-i="t4">Escolha aleatória</span><i class="b" style="width:10%"></i><b>10%</b></div></div>
+<div class="cols"><div><h3 data-i="m1">Decisão</h3><p data-i="m1t">Priorizar os trechos da lista e combater colisão frontal: 7% dos acidentes e 31% das mortes.</p></div><div><h3 data-i="m2">Limite</h3><p data-i="m2t">Os dados não trazem o volume de tráfego. A lista mostra onde há mais mortes, não onde cada viagem é mais arriscada.</p></div><div><h3 data-i="m3">Dados</h3><p data-i="m3t">Acidentes da PRF de 2020 a 2023. O painel deixa de fora 691 registros sem rodovia informada, com 15 mortes.</p></div></div>
+<p class="code"><a href="https://github.com/GabrielSicari/analise_acidente" data-i="g1">Ver o código e os testes</a></p></div></section>
+
+<section class="band"><div class="in"><h2 data-i="q1">Quanto cada loja vai vender em seis semanas</h2><p class="lead" data-i="q1l">Previsão de vendas para uma rede de varejo decidir quanto investir em cada loja. O modelo final errou 9% em média, contra 21% de repetir a média histórica.</p><p class="mut" style="margin-top:14px" data-i="q1s">Na validação cruzada por tempo, antes do ajuste final, o erro foi de 12%. Dados públicos da rede Rossmann, projeto de 2023.</p><p class="code"><a href="https://github.com/GabrielSicari/previsao_de_vendas" data-i="g2">Ver o código</a></p></div></section>
+
+<style>
+.sobre{background:var(--sign);color:#fff}.sobre .two{margin-top:26px}.sobre dl{margin:0;display:grid;gap:16px}dt{font-weight:800}dd{margin:0}footer .cont{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:22px;font-size:19px;font-weight:600}footer .cont a{padding:8px 0;overflow-wrap:anywhere}
+</style>
+<section class="band sobre" id="sobre"><div class="in"><h2 data-i="s1">Mais de três anos transformando dados em decisão</h2><div class="two"><div><p data-i="s1l">Cuido do caminho todo: entender o pedido da área de negócio, modelar, publicar e manter rápido. Meus painéis atendem cerca de 1.200 usuários.</p><p style="margin-top:16px" data-i="s1m">Sou tecnólogo em Ciência de Dados pelo Mackenzie e curso o MBA em Data Science & Analytics na POLI USP PRO. Falo inglês avançado.</p></div>
+<dl><div><dt>BI</dt><dd data-i="d1">Power BI, DAX, Power Query, modelagem semântica, Power BI Embedded, Tabular Editor</dd></div><div><dt data-i="d2h">Dados e nuvem</dt><dd>Microsoft Fabric, Lakehouse, Delta Lake, Azure</dd></div><div><dt data-i="d3h">Programação</dt><dd>SQL, Python, pandas, Polars, scikit-learn</dd></div></dl></div></div></section></main>
+<footer class="band" id="contato"><div class="in"><h2 data-i="f1">Contato</h2><div class="cont"><a href="https://www.linkedin.com/in/gabrielsicari">LinkedIn</a><a href="https://github.com/GabrielSicari">GitHub</a><a href="mailto:gabrielsicari034@gmail.com">gabrielsicari034@gmail.com</a></div></div></footer>
+<div id="tip"></div>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const EN={n1:'Projects',n2:'About',n3:'Contact',h1:'BI developer. I build fast semantic models and dashboards that lead to a decision, with Power BI, Microsoft Fabric, SQL and Python.',hc:'Deaths on Brazilian federal highways, 2020 to 2023. Each bar groups 1% of the 10 km stretches. The deadliest 10%, in orange, add up to 39%.',r1:'60 → 4',r1t:'dashboards, after centralizing the metrics',r2:'−50%',r2t:'in BI platform capacity cost',r3:'30 → 3 min',r3t:'to refresh the optimized models',
+p1:'Where to start policing the highways',p1l:'I analyzed 260 thousand crashes recorded by the Brazilian Federal Highway Police to build a priority list. Picking 10% of the stretches already reaches about a third of the following year’s deaths.',ufl:'State',k1:'deaths',k2:'crashes',k3:'deaths per 100 crashes',k4:'of deaths in 10% of stretches',c1:'The 10 stretches with the most deaths',c1s:'10 km stretches, 2020 to 2023',c2:'A few crash types kill the most',kA:'% of crashes',kB:'% of deaths',
+t1:'Does the list still hold the next year?',t1l:'I picked the stretches with 2020 to 2022 data and measured them in 2023. The figure drops from 41% to 31%, because part of the concentration is chance. It is still three times what a random pick would reach.',t2:'In the years used to pick',t3:'In 2023, the real test',t4:'Random pick',m1:'Decision',m1t:'Prioritize the stretches on the list and target head-on collisions: 7% of crashes and 31% of deaths.',m2:'Limit',m2t:'The data has no traffic volume. The list shows where more people die, not where each trip is riskier.',m3:'Data',m3t:'Federal Highway Police crash records, 2020 to 2023. The dashboard leaves out 691 records with no highway given, with 15 deaths.',
+q1:'How much each store will sell in six weeks',q1l:'A sales forecast for a retail chain to decide how much to invest in each store. The final model missed by 9% on average, against 21% when repeating the historical average.',q1s:'In time-based cross-validation, before final tuning, the error was 12%. Public data from the Rossmann chain, 2023 project.',g1:'See the code and tests',g2:'See the code',s1:'More than three years turning data into decisions',s1l:'I handle the whole path: understanding the business request, modeling, releasing and keeping it fast. My dashboards serve about 1,200 users.',s1m:'I hold a technologist degree in Data Science from Mackenzie and am taking the MBA in Data Science & Analytics at POLI USP PRO. I speak advanced English.',d1:'Power BI, DAX, Power Query, semantic modeling, Power BI Embedded, Tabular Editor',d2h:'Data and cloud',d3h:'Programming',f1:'Contact'};
+const PT={};document.querySelectorAll('[data-i]').forEach(e=>PT[e.dataset.i]=e.textContent);
+const T={'Atropelamento de Animal':['Atropelamento de animal','Animal hit'],'Atropelamento de Pedestre':['Atropelamento de pedestre','Pedestrian hit'],'Capotamento':['Capotamento','Rollover'],'Colisao com objeto':['Colisão com objeto','Object collision'],'Colisao com objeto estatico':['Colisão com objeto fixo','Fixed object collision'],'Colisao frontal':['Colisão frontal','Head-on collision'],'Colisao lateral':['Colisão lateral','Side collision'],'Colisao lateral mesmo sentido':['Lateral, mesmo sentido','Sideswipe, same way'],'Colisao lateral sentido oposto':['Lateral, sentido oposto','Sideswipe, opposite way'],'Colisao transversal':['Colisão transversal','Right-angle collision'],'Colisao traseira':['Colisão traseira','Rear-end collision'],'Saida de leito carrocavel':['Saída de pista','Ran off the road'],'Tombamento':['Tombamento','Overturn'],'Queda de ocupante de veiculo':['Queda de ocupante','Occupant fall'],'Engavetamento':['Engavetamento','Pile-up']};
+let en=false,S=[],C=[];
+const f=(n,d=0)=>n.toLocaleString(en?'en-US':'pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}),sum=(a,k)=>a.reduce((s,r)=>s+r[k],0);
+const csv=t=>{const[h,...r]=t.trim().split(/\r?\n/);const k=h.split(',');return r.map(l=>{const v=l.split(',');return Object.fromEntries(k.map((c,i)=>[c,isNaN(v[i])?v[i]:+v[i]]))})};
+const conc=a=>{const s=a.map(r=>r.m).sort((x,y)=>y-x),t=s.reduce((p,q)=>p+q,0),k=Math.max(1,Math.floor(s.length*.1));return t?s.slice(0,k).reduce((p,q)=>p+q,0)/t*100:0};
+function hero(){const v=$('heroSvg'),W=v.clientWidth,H=v.clientHeight;if(!S.length||!W)return;const s=S.map(r=>r.m).sort((a,b)=>b-a),n=s.length,g=Array.from({length:100},(_,i)=>s.slice(Math.floor(i*n/100),Math.floor((i+1)*n/100)).reduce((a,b)=>a+b,0)),mx=g[0],w=W/100;
+v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.setAttribute('aria-label',(en?EN:PT).hc);v.innerHTML=g.map((x,i)=>`<rect x="${i*w}" y="${H-Math.max(2,x/mx*H)}" width="${Math.max(1,w-1.5)}" height="${Math.max(2,x/mx*H)}" fill="${i<10?'#ff8a4c':'#8fb0f5'}"/>`).join('')}
+function draw(){const u=$('uf').value,a=u?S.filter(r=>r.uf===u):S,c=u?C.filter(r=>r.uf===u):C,m=sum(a,'m'),n=sum(a,'ac');
+$('k1').textContent=f(m);$('k2').textContent=f(n);$('k3').textContent=f(m/n*100,1);$('k4').textContent=f(conc(a))+'%';
+const t=[...a].sort((x,y)=>y.m-x.m||y.ac-x.ac).slice(0,10).filter(r=>r.m),mx=t[0]?.m||1;
+$('top').innerHTML=t.map(r=>`<div class="row" data-t="${f(r.ac)} ${en?'crashes':'acidentes'}, ${f(r.m)} ${en?'deaths':'mortes'}"><span>BR-${String(r.br).padStart(3,'0')} ${esc(r.uf)}, km ${r.seg}–${r.seg+10}</span><i style="width:${r.m/mx*100}%"></i><b>${r.m}</b></div>`).join('');
+const o={};c.forEach(r=>{const q=o[r.tipo_acidente]??={ac:0,m:0};q.ac+=r.ac;q.m+=r.m});const l=Object.entries(o).sort((x,y)=>y[1].m-x[1].m).slice(0,6),mp=Math.max(...l.flatMap(([,q])=>[q.ac/n,q.m/m]));
+$('tipos').innerHTML=l.map(([k,q])=>{const nm=(T[k]||[k,k])[+en],pa=q.ac/n*100,pm=q.m/m*100;return`<div class="row" data-t="${esc(nm)}: ${f(pa,1)}% ${en?'of crashes':'dos acidentes'}, ${f(pm,1)}% ${en?'of deaths':'das mortes'}"><span>${esc(nm)}</span><span class="pair"><i class="b" style="width:${q.ac/n/mp*100}%"></i><i style="width:${q.m/m/mp*100}%"></i></span><b>${f(pm)}%</b></div>`}).join('')}
+function lang(){const D=en?EN:PT;document.documentElement.lang=en?'en':'pt-BR';document.querySelectorAll('[data-i]').forEach(e=>e.textContent=D[e.dataset.i]);$(en?'len':'lpt').setAttribute('aria-current','true');$(en?'lpt':'len').removeAttribute('aria-current');if(S.length){const o=$('uf').options[0];o.textContent=en?'All of Brazil':'Brasil todo';hero();draw()}}
+function route(){const h=location.hash;if(h==='#en'||h==='#pt'){en=h==='#en';lang();scrollTo(0,0)}}
+$('uf').addEventListener('change',draw);addEventListener('hashchange',route);$('lpt').addEventListener('click',()=>{en=false;lang()});$('len').addEventListener('click',()=>{en=true;lang()});
+const tip=$('tip');addEventListener('pointermove',e=>{const r=e.target.closest?.('[data-t]');tip.style.display=r?'block':'none';if(r){tip.textContent=r.dataset.t;tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=e.clientY+16+'px'}});
+$('st').textContent='Carregando dados…';lang();route();
+Promise.all(['trechos.csv','tipos.csv'].map(x=>fetch(x).then(r=>{if(!r.ok)throw 0;return r.text()}))).then(([a,b])=>{S=csv(a);C=csv(b);$('st').textContent='';$('uf').innerHTML='<option value=""></option>'+[...new Set(S.map(r=>r.uf))].sort().map(u=>`<option>${esc(u)}</option>`).join('');lang();const ro=new ResizeObserver(hero);ro.observe($('heroSvg'))}).catch(()=>$('st').textContent=en?'Could not load the data.':'Não foi possível carregar os dados.');
+}</script></body></html>
